@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>B2B leads kopen? Onderzochte leadlijsten op maat | YSlead</title>
-  <meta name="description" content="B2B leads kopen? YSlead maakt zakelijke leadlijsten op maat met onderzochte prospects, openbare contactroutes en relevante context. Vraag gratis proefleads aan.">
+  <meta name="description" content="Zakelijke B2B leads kopen? Bekijk een volledig prospectdossier met commerciële signalen, contactroutes, bronnen en kwaliteitscontrole. Gratis proefleads.">
   <meta name="theme-color" content="#001847">
   <meta property="og:title" content="B2B leads kopen? Onderzochte leadlijsten op maat | YSlead">
   <meta property="og:description" content="Koop geen willekeurige bedrijfsdata. Kies voor B2B-prospects die passen bij jouw doelgroep, met onderzoek en bruikbare context.">
@@ -272,7 +272,61 @@
     .mobile-nav-list{width:calc(100% - 28px)}
     .mobile-nav-panel:not([hidden]){max-height:calc(100vh - 68px)}
   }
-</style>
+
+    /* Lead product presentation: scoped to this page, no new dependencies. */
+    .lead-product{background:linear-gradient(180deg,#fff 0%,var(--ice) 100%)}
+    .lead-product .seo-intro{max-width:900px}
+    .lead-product-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:34px}
+    .lead-dossier,.lead-quality,.lead-case{min-width:0;border:1px solid var(--border);border-radius:20px;background:#fff;overflow:hidden}
+    .lead-dossier{box-shadow:0 12px 35px rgba(0,24,71,.07)}
+    .lead-dossier-head{padding:27px 30px;background:var(--navy);color:#fff}
+    .lead-dossier-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:19px}
+    .lead-dossier-top span{font-size:11px;font-weight:800;letter-spacing:.07em;color:#BFD5FB}
+    .lead-dossier-top .lead-example-tag{border:1px solid #6F92C9;border-radius:20px;padding:5px 10px;color:#fff;letter-spacing:0;font-weight:650}
+    .lead-dossier-head h3{font-size:clamp(23px,3vw,31px);color:#fff;line-height:1.18}
+    .lead-dossier-head p{font-size:14px;line-height:1.6;color:#DFE9FC;margin:10px 0 0}
+    .lead-facts{margin:0;padding:20px 30px;background:#F6F9FF;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 20px;border-bottom:1px solid var(--border)}
+    .lead-facts div,.lead-contact div{min-width:0}
+    .lead-facts dt,.lead-contact dt{font-size:11px;color:#52617B;font-weight:750;margin:0 0 5px}
+    .lead-facts dd,.lead-contact dd{font-size:14px;line-height:1.5;color:var(--navy);font-weight:650;margin:0;overflow-wrap:anywhere}
+    .lead-dossier-body{padding:0 30px}
+    .lead-detail{padding:21px 0;border-bottom:1px solid var(--border)}
+    .lead-detail:last-child{border-bottom:0}
+    .lead-detail h4{font-size:15px;color:var(--navy);line-height:1.4;margin:0 0 9px;display:flex;align-items:baseline;gap:8px}
+    .lead-detail h4 span{color:var(--blue);font-size:11px;font-weight:850;letter-spacing:.05em}
+    .lead-detail p{font-size:14px;color:var(--text);line-height:1.65;margin:0}
+    .lead-detail p+p{margin-top:8px}
+    .lead-detail .lead-small{font-size:12px;color:#52617B;margin-top:8px}
+    .lead-contact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin:12px 0 0}
+    .lead-quote{background:#EDF4FF;border-left:3px solid var(--blue);padding:13px 15px;border-radius:0 9px 9px 0;margin:0;font-size:14px;line-height:1.7;color:var(--navy)}
+    .lead-detail .lead-risk{margin-top:8px;color:#52617B}
+    .lead-side{display:grid;gap:22px}
+    .lead-quality,.lead-case{padding:25px}
+    .lead-quality h3,.lead-case h3{font-size:24px;line-height:1.2}
+    .lead-side p{font-size:14px;line-height:1.65;color:var(--text);margin:12px 0}
+    .lead-quality ul{list-style:none;padding:0;margin:20px 0}
+    .lead-quality li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:13px 0;border-bottom:1px solid var(--border)}
+    .lead-quality li:last-child{border-bottom:0}
+    .lead-tick{background:#EAF2FF;color:var(--blue);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:900}
+    .lead-quality li strong{font-size:14px;color:var(--navy);display:block;line-height:1.4}
+    .lead-quality li p{font-size:13px;color:#52617B;margin:4px 0 0}
+    .lead-textlink{display:inline-block;color:var(--blue);font-weight:750;font-size:14px;text-decoration:underline;text-underline-offset:3px;line-height:1.5}
+    .lead-case{background:#fff}
+    .lead-case-stat{display:flex;align-items:center;gap:13px;margin:20px 0;padding:15px;background:#F6F9FF;border:1px solid var(--border);border-radius:13px}
+    .lead-case-stat strong{font-size:42px;line-height:1;color:var(--blue);letter-spacing:-.06em}
+    .lead-case-stat span{font-size:14px;line-height:1.45;color:var(--navy);font-weight:650}
+    .lead-case .btn{width:100%;text-align:center;min-height:48px;height:auto;padding:12px 14px;white-space:normal}
+    .lead-case .lead-small{font-size:12px;color:#52617B}
+    .lead-product-note{margin-top:24px;font-size:13px;line-height:1.7;color:#52617B;max-width:940px}
+    .lead-choice{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px 22px}
+    .lead-delivery-note{margin-top:18px;font-size:13px;color:#52617B;line-height:1.6}
+    .lead-product [id],.seo-section[id],.seo-section h2[id]{scroll-margin-top:100px}
+    .lead-product a:focus-visible{outline:3px solid #97B8F9;outline-offset:3px}
+    @media(max-width:900px){.lead-product-layout{grid-template-columns:minmax(0,1fr)}.lead-side{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+    @media(max-width:640px){.lead-product-layout{gap:20px;margin-top:24px}.lead-side{grid-template-columns:minmax(0,1fr);gap:16px}.lead-dossier-head{padding:22px 18px}.lead-dossier-body{padding:0 18px}.lead-facts{padding:17px 18px;gap:14px}.lead-quality,.lead-case{padding:20px}.lead-detail{padding:18px 0}.lead-contact{gap:12px 10px}.lead-contact dd{font-size:13px}.lead-product .seo-intro{margin-bottom:20px}}
+    @media(max-width:360px){.lead-facts,.lead-contact{grid-template-columns:1fr}}
+
+  </style>
 </head>
 <body>
   <nav class="nav">
@@ -328,87 +382,101 @@
         <div class="seo-highlights">
           <span>Afgestemd op jouw doelgroep</span>
           <span>Onderzoek per bedrijf</span>
+          <span>Levering mogelijk binnen 24 uur</span>
           <span>Inhoud en prijs vooraf bespreken</span>
         </div>
       </div>
     </header>
 
-    <section class="seo-section" aria-labelledby="wat-koopt-u">
+    <section class="seo-section lead-product" aria-labelledby="wat-koopt-u">
       <div class="container">
-        <div class="section-kicker">Wat je ontvangt</div>
-        <h2 id="wat-koopt-u">Zakelijke leads kopen met meer context dan alleen een naam.</h2>
-        <p class="seo-intro">Met een B2B-leadlijst van YSlead krijg je een selectie van potentiële zakelijke klanten, gebaseerd op jouw zoekprofiel. We kijken niet alleen of een bedrijf bestaat, maar ook waarom het commercieel relevant zou kunnen zijn.</p>
-        <div class="seo-grid">
-          <article class="seo-card">
-            <span class="seo-label">01 / Doelgroep</span>
-            <h3>Bedrijven die bij je passen</h3>
-            <p>We selecteren op de afgesproken branche, regio, bedrijfstype, omvang en andere criteria die voor jouw aanbod belangrijk zijn.</p>
+        <div class="section-kicker">Meer dan een leadlijst</div>
+        <h2 id="wat-koopt-u">Zakelijke leads kopen? Dit ontvang je per onderzochte prospect.</h2>
+        <p class="seo-intro">Geen willekeurige lijst met bedrijfsnamen, maar een selectie op maat van jouw branche, regio en ideale klant. Per prospect onderzoeken we waarom het bedrijf relevant kan zijn, welke zakelijke contactroute past en hoe je het gesprek persoonlijk kunt openen. Hieronder zie je alle onderdelen van een uitgewerkt prospectdossier.</p>
+        <div class="lead-product-layout">
+          <article class="lead-dossier" aria-labelledby="voorbeeld-dossier">
+            <header class="lead-dossier-head">
+              <div class="lead-dossier-top"><span>YSlead / PROSPECTDOSSIER</span><span class="lead-example-tag">Illustratief voorbeeld</span></div>
+              <h3 id="voorbeeld-dossier">Een zakelijke locatie in ontwikkeling</h3>
+              <p>Een verandering in het gebruik van een bedrijfslocatie biedt een mogelijke aanleiding om onderhoudsafspraken te bespreken.</p>
+            </header>
+            <dl class="lead-facts">
+              <div><dt>Bedrijfsnaam en locatie</dt><dd>Voorbeeldbedrijf A, Midden-Nederland</dd></div>
+              <div><dt>Sector</dt><dd>Zakelijke dienstverlening</dd></div>
+              <div><dt>Passende dienst</dt><dd>Zakelijke schoonmaak en onderhoud</dd></div>
+              <div><dt>Commerciële situatie</dt><dd>Nieuwe gebruiksfase van een locatie</dd></div>
+            </dl>
+            <div class="lead-dossier-body">
+              <div class="lead-detail">
+                <h4><span>01</span> Aanleiding voor contact</h4>
+                <p>Een zakelijke locatie bereidt zich voor op een nieuwe gebruiksfase met meerdere gebruikers en bezoekers. Dat kan een passend moment zijn om de inrichting van de facilitaire dienstverlening te bespreken.</p>
+                <p class="lead-small">In een klantdossier: het concrete signaal, publicatiedatum en relevante planning, voor zover bevestigd.</p>
+              </div>
+              <div class="lead-detail">
+                <h4><span>02</span> Waarom dit interessant kan zijn</h4>
+                <p>Het type locatie, het verwachte gebruik en het werkgebied sluiten aan bij een zakelijke schoonmaakdienst. Regelmatige schoonmaak kan relevant worden, maar een openstaande opdracht is niet aangetoond.</p>
+              </div>
+              <div class="lead-detail">
+                <h4><span>03</span> Zakelijke contactgegevens</h4>
+                <dl class="lead-contact">
+                  <div><dt>Bedrijfswebsite</dt><dd>Directe website in klantdossier</dd></div>
+                  <div><dt>Contactpersoon en functie</dt><dd>Facilitair verantwoordelijke, indien bevestigd</dd></div>
+                  <div><dt>Zakelijk e-mailadres</dt><dd>Openbaar adres, indien beschikbaar</dd></div>
+                  <div><dt>Telefoonnummer</dt><dd>Openbaar zakelijk nummer, indien beschikbaar</dd></div>
+                  <div><dt>Contactroute</dt><dd>Via het zakelijke bedrijfskanaal naar de verantwoordelijke</dd></div>
+                  <div><dt>Professioneel profiel</dt><dd>Relevante openbare profielverwijzing, indien gevonden</dd></div>
+                </dl>
+              </div>
+              <div class="lead-detail">
+                <h4><span>04</span> Aanbevolen benaderingshoek</h4>
+                <blockquote class="lead-quote">“Ik zag dat er bij jullie locatie binnenkort iets verandert. Zijn de afspraken voor het onderhoud al ingevuld, of staan jullie open voor een korte kennismaking?”</blockquote>
+              </div>
+              <div class="lead-detail">
+                <h4><span>05</span> Kans en aandachtspunten</h4>
+                <p><strong>Mogelijke opdracht:</strong> terugkerende schoonmaak en onderhoud van zakelijke ruimtes.</p>
+                <p class="lead-risk"><strong>Aandachtspunten:</strong> mogelijk is er al een vaste leverancier. Koopintentie is niet bevestigd.</p>
+                <p class="lead-risk"><strong>Nog te controleren:</strong> wie de leverancierskeuze maakt en wanneer bestaande afspraken worden herzien.</p>
+              </div>
+              <div class="lead-detail">
+                <h4><span>06</span> Aanbevolen volgende stap</h4>
+                <p>Gebruik een passende, toegestane zakelijke contactroute om te achterhalen wie verantwoordelijk is voor onderhoud. Sluit de benadering aan op de verandering van de locatie.</p>
+              </div>
+              <div class="lead-detail">
+                <h4><span>07</span> Bronnen en controlestatus</h4>
+                <p><strong>Bronnen:</strong> directe verwijzingen naar de gevonden bedrijfsontwikkeling en de zakelijke contactinformatie.</p>
+                <p><strong>Controle:</strong> onderzoeksdatum, verificatiestatus en eventuele ontbrekende informatie.</p>
+                <p class="lead-small">Dit is een illustratie van de rapportstructuur, geen actuele lead. Er zijn daarom geen echte namen, bronlinks of verificatiedata ingevuld.</p>
+              </div>
+            </div>
           </article>
-          <article class="seo-card">
-            <span class="seo-label">02 / Onderbouwing</span>
-            <h3>Een reden om contact te leggen</h3>
-            <p>Waar mogelijk voegen we concrete signalen toe, zoals groei, vacatures of ontwikkelingen die aansluiten bij jouw dienst.</p>
-          </article>
-          <article class="seo-card">
-            <span class="seo-label">03 / Contactroute</span>
-            <h3>Openbare zakelijke contactinformatie</h3>
-            <p>Je ontvangt passende openbare contactmogelijkheden en, waar verifieerbaar, informatie over een relevante contactpersoon.</p>
-          </article>
-          <article class="seo-card">
-            <span class="seo-label">04 / Actie</span>
-            <h3>Praktisch voor je eigen outreach</h3>
-            <p>We leveren overzichtelijke informatie waarmee je zelf een gerichte en persoonlijke benadering kunt voorbereiden.</p>
-          </article>
+          <div class="lead-side">
+            <aside class="lead-quality" aria-labelledby="verschil">
+              <span class="seo-label">Onze kwaliteitsstandaard</span>
+              <h3 id="verschil">Onderzoek boven volume.</h3>
+              <p>Een gerichte B2B-leadlijst is pas bruikbaar als de selectie én de onderbouwing kloppen. Daarom kijken we verder dan een standaard database-export.</p>
+              <ul>
+                <li><span class="lead-tick" aria-hidden="true">✓</span><div><strong>Doelgroep en uitsluitingen</strong><p>We toetsen de match met jouw dienst, regio en afgesproken criteria.</p></div></li>
+                <li><span class="lead-tick" aria-hidden="true">✓</span><div><strong>Brede selectie en actuele signalen</strong><p>We zoeken via meerdere bronnen en beoordelen relevante recente, toekomstige of structurele ontwikkelingen.</p></div></li>
+                <li><span class="lead-tick" aria-hidden="true">✓</span><div><strong>Bronnen en commerciële relevantie</strong><p>We controleren de onderbouwing en scheiden feiten van commerciële aannames.</p></div></li>
+                <li><span class="lead-tick" aria-hidden="true">✓</span><div><strong>Verifieerbare zakelijke contactroutes</strong><p>Geen gegokte namen of e-mailadressen. Onbevestigde contactinformatie wordt als zodanig aangegeven.</p></div></li>
+                <li><span class="lead-tick" aria-hidden="true">✓</span><div><strong>Persoonlijke benaderingshoek</strong><p>Een specifieke aanleiding die aansluit bij het bedrijf en jouw aanbod.</p></div></li>
+                <li><span class="lead-tick" aria-hidden="true">✓</span><div><strong>Eindcontrole vóór oplevering</strong><p>We controleren de selectie opnieuw op fouten, doublures, uitsluitingen en onzekerheden.</p></div></li>
+              </ul>
+              <a class="lead-textlink" href="/commerciele-signalen/">Meer over onze onderzoeksmethode</a>
+            </aside>
+            <aside class="lead-case" aria-labelledby="praktijkcase-leads">
+              <span class="seo-label">Echt uitgevoerd onderzoek</span>
+              <h3 id="praktijkcase-leads">Van klantprofiel naar vijf onderzochte prospects.</h3>
+              <p>Voor een Nederlandse dienstverlener leverden we vijf afzonderlijke prospectdossiers op, inclusief commerciële aanleidingen, zakelijke contactroutes en persoonlijke benaderingshoeken.</p>
+              <div class="lead-case-stat"><strong>5</strong><span>Uitgewerkte prospectdossiers in één echte klantopdracht</span></div>
+              <a class="btn btn-primary" href="/voorbeelden/">Bekijk de volledige praktijkcase <span aria-hidden="true">→</span></a>
+              <p class="lead-small">Vertrouwelijk gepresenteerd. Deze case toont de onderzoekslevering, niet het aantal gerealiseerde verkopen of afspraken.</p>
+            </aside>
+          </div>
         </div>
-        <div class="seo-explain"><strong>Goed om te weten:</strong> onze prospectlijsten bestaan uit onderzochte potentiële klanten. Het zijn niet automatisch warme leads, ingevulde offerteaanvragen of bedrijven die al toestemming hebben gegeven om benaderd te worden. We maken dit onderscheid bewust duidelijk.</div>
-      </div>
-    </section>
-
-    <section class="seo-section alt" aria-labelledby="verschil">
-      <div class="container">
-        <div class="section-kicker">Waarom YSlead</div>
-        <h2 id="verschil">Een leadlijst op maat in plaats van een generieke database.</h2>
-        <p class="seo-intro">Een grote database met bedrijfsnamen kan handig zijn als je vooral volume zoekt. Wil je juist weten welke bedrijven bij jouw commerciële doel passen, dan is een gerichte prospectlijst vaak een logischere aanpak. YSlead richt zich op die selectie en de onderbouwing ervan.</p>
-        <div class="seo-links">
-          <a href="/voorbeelden/">Bekijk onze praktijkcase van B2B prospectonderzoek</a>
-          <a href="/commerciele-signalen/">Hoe onderzoeken we commerciële signalen?</a>
-          <a href="/acquisitie-uitbesteden/">Liever ook eerste outreach en gesprekken uitbesteden?</a>
-          <a href="/#hoe-het-werkt">Lees meer over onze werkwijze</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="seo-section" aria-labelledby="leadlijst-checklist">
-      <div class="container">
-        <div class="section-kicker">Praktische keuzehulp</div>
-        <h2 id="leadlijst-checklist">Waar let je op als je B2B-leads gaat kopen?</h2>
-        <p class="seo-intro">Niet elke zakelijke leadlijst is hetzelfde. Een bestand met contactgegevens, een onderzochte prospectlijst en een lijst met warme aanvragen hebben elk een ander doel. Gebruik deze punten om te bepalen welke oplossing je nodig hebt.</p>
-        <div class="seo-grid">
-          <article class="seo-card">
-            <span class="seo-label">01 / Zoekprofiel</span>
-            <h3>Past de selectie bij jouw ideale klant?</h3>
-            <p>Leg vooraf vast welke branches, regio's, bedrijfsgroottes en eventuele uitsluitingen belangrijk zijn. Zonder heldere criteria zegt het aantal leads weinig over de bruikbaarheid.</p>
-          </article>
-          <article class="seo-card">
-            <span class="seo-label">02 / Onderzoek</span>
-            <h3>Weet je waarom het bedrijf relevant is?</h3>
-            <p>Vraag welke informatie is gecontroleerd en of de selectie een concrete onderbouwing bevat. Een actueel signaal kan nuttig zijn, maar is geen bewijs dat een bedrijf wil kopen.</p>
-          </article>
-          <article class="seo-card">
-            <span class="seo-label">03 / Levering</span>
-            <h3>Zijn inhoud en prijs vooraf duidelijk?</h3>
-            <p>Stem het aantal prospects, de gewenste gegevens en de diepgang van het onderzoek af voordat je bestelt. Een kleinere, gerichte prospectlijst kan voor jouw aanpak praktischer zijn dan een grote export.</p>
-          </article>
-          <article class="seo-card">
-            <span class="seo-label">04 / Gebruik</span>
-            <h3>Hoe ga je de contactgegevens gebruiken?</h3>
-            <p>Bedenk vooraf hoe je bedrijven rechtmatig kunt benaderen. Beschikbare contactinformatie betekent niet automatisch toestemming voor commerciële e-mail.</p>
-          </article>
-        </div>
-        <div class="seo-links" style="margin-top:28px">
-          <a href="/voorbeelden/">Bekijk een echte praktijkcase en extra sectorvoorbeelden</a>
-          <a href="/leadlijst-aanvragen/">Bespreek een B2B-leadlijst op maat</a>
-        </div>
+        <p class="lead-product-note">De precieze gegevens en het bestandsformaat spreken we per opdracht af. Bronnen, persoonlijke contactgegevens en andere velden worden alleen ingevuld wanneer ze relevant en verifieerbaar zijn. Het voorbeeld is gebaseerd op de opbouw van onze rapporttemplate en het type signaal uit onze geanonimiseerde praktijkcase.</p>
+        <div class="seo-explain" id="leadlijst-checklist"><strong>Goed om te weten:</strong> een onderbouwde B2B-prospect is geen warme lead, offerteaanvraag of bewijs van koopintentie. Ook geeft openbare contactinformatie niet automatisch toestemming voor commerciële benadering. Wil je vooral grote aantallen contactgegevens, dan kan een database een andere oplossing zijn. Zoek je juist onderzochte bedrijven met commerciële context, dan sluit een leadlijst op maat beter aan.</div>
+        <div class="lead-choice"><a class="lead-textlink" href="/acquisitie-uitbesteden/">Liever ook eerste outreach en gesprekken uitbesteden?</a><a class="lead-textlink" href="/leadlijst-aanvragen/">Bespreek jouw leadlijst op maat</a></div>
       </div>
     </section>
 
@@ -424,13 +492,13 @@
           </div>
           <div class="seo-step">
             <div class="count">STAP 02</div>
-            <h3>We stemmen inhoud en prijs af</h3>
-            <p>We beoordelen je vraag en bespreken wat realistisch onderzocht en aangeleverd kan worden. Je ontvangt pas na akkoord een factuur.</p>
+            <h3>We stemmen prijs en planning af</h3>
+            <p>We bespreken welke gegevens je ontvangt, de prijs en de verwachte levertijd. Je ontvangt pas na akkoord een factuur.</p>
           </div>
           <div class="seo-step">
             <div class="count">STAP 03</div>
             <h3>Je ontvangt de onderzochte lijst</h3>
-            <p>Na de gemaakte afspraken selecteren en controleren we relevante bedrijven en leveren we de afgesproken gegevens overzichtelijk aan.</p>
+            <p>We onderzoeken, selecteren en controleren de prospects en leveren de afgesproken gegevens overzichtelijk aan.</p>
           </div>
         </div>
       </div>
@@ -452,6 +520,10 @@
           <details>
             <summary>Wat kost een B2B-leadlijst?</summary>
             <p>De prijs hangt af van het aantal bedrijven, de criteria en de diepgang van het onderzoek. We bespreken vooraf de inhoud en prijs. Een aanvraag is vrijblijvend en leidt niet automatisch tot een bestelling.</p>
+          </details>
+          <details>
+            <summary>Hoe snel kan mijn B2B-leadlijst worden geleverd?</summary>
+            <p>Afhankelijk van de omvang en complexiteit van je opdracht is levering binnen 24 uur na akkoord mogelijk. We spreken de planning vooraf af en leveren pas op nadat de afgesproken controles zijn afgerond.</p>
           </details>
           <details>
             <summary>Mag ik bedrijven uit de lijst direct een commerciële e-mail sturen?</summary>
