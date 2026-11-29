@@ -265,6 +265,62 @@
     @media(max-width:960px){.seo-steps{grid-template-columns:1fr}}
     @media(max-width:640px){.seo-hero{padding:45px 0 55px}.seo-hero h1{font-size:39px}.seo-lead{font-size:16px}.seo-grid{grid-template-columns:1fr}.seo-section{padding:62px 0}.seo-actions .btn{width:100%}.acq-faq-section{padding:48px 0}.seo-faq summary{padding:10px 14px}.seo-faq p{padding:0 14px 14px}.acq-faq-group h3{padding:12px 14px}.seo-footercta{padding:55px 0}}
 
+
+    /* Compact acquisition example and reporting illustration */
+    .acq-practice{padding:70px 0;background:linear-gradient(145deg,#F6F9FF,#EDF4FF);border-block:1px solid var(--border)}
+    .acq-practice .seo-intro{margin:16px 0 24px}
+    .acq-demo-note{display:flex;align-items:flex-start;gap:8px;color:#405171;font-size:13px;line-height:1.55;margin:0 0 18px}
+    .acq-demo-note strong{color:var(--navy)}
+    .acq-demo-note svg{width:18px;height:18px;flex:none;color:var(--blue)}
+    .acq-practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+    .acq-demo-card{min-width:0;background:#fff;border:1px solid var(--border);border-radius:20px;overflow:hidden;box-shadow:0 10px 32px rgba(0,24,71,.06)}
+    .acq-demo-top{padding:20px 22px 15px}
+    .acq-demo-top h3{font-size:23px;line-height:1.25}
+    .acq-demo-top p,.acq-demo-panel p{font-size:14px;line-height:1.6;color:var(--muted);margin:8px 0 0}
+    .acq-demo-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:5px;margin:0 16px;background:#F0F5FE;border:1px solid var(--border);border-radius:12px}
+    .acq-demo-tabs[hidden],.acq-demo-panel[hidden]{display:none}
+    .acq-demo-tabs button{min-width:0;min-height:44px;background:transparent;border:1px solid transparent;border-radius:8px;cursor:pointer;color:#405171;font-size:12px;font-weight:750;padding:6px 3px;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+    .acq-demo-tabs button[aria-selected="true"]{color:var(--blue);background:#fff;border-color:#D1E2FF;box-shadow:0 2px 6px rgba(0,24,71,.06)}
+    .acq-demo-tabs button:focus-visible,.acq-demo-panel:focus-visible,.acq-report-more summary:focus-visible{outline:2px solid var(--blue);outline-offset:-2px}
+    .acq-demo-panel{padding:20px 22px}
+    .acq-demo-panel + .acq-demo-panel:not([hidden]){border-top:1px solid var(--border)}
+    .acq-demo-panel h4{font-size:19px;line-height:1.3;letter-spacing:-.025em;color:var(--navy);margin:6px 0 0}
+    .acq-demo-phase{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--blue)}
+    .acq-demo-fields{margin:16px 0 0;display:grid;gap:0;border:1px solid var(--border);border-radius:12px;overflow:hidden}
+    .acq-demo-fields div{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:10px;padding:10px 12px;align-items:start;background:#F6F9FF}
+    .acq-demo-fields div+div{border-top:1px solid var(--border)}
+    .acq-demo-fields dt{font-size:12px;color:var(--muted);line-height:1.5}
+    .acq-demo-fields dd{margin:0;color:var(--navy);font-size:13px;line-height:1.5;font-weight:650;overflow-wrap:anywhere}
+    .acq-demo-statusline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:16px 0 0;font-size:12px;color:var(--muted)}
+    .acq-demo-tag{display:inline-block;font-size:11px;font-weight:750;color:#405171;background:#F0F4FA;padding:5px 8px;border-radius:7px;line-height:1.4}
+    .acq-demo-tag.active{color:#004CC6;background:#EAF2FF}
+    .acq-demo-tag.positive{color:#16613F;background:#E6F5ED}
+    .acq-report-bar{background:var(--navy);color:#fff;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13px;font-weight:750}
+    .acq-report-bar small{color:#D8E4FA;font-size:10px;letter-spacing:.07em}
+    .acq-report-body{padding:18px 20px}
+    .acq-report-body h3{font-size:21px;line-height:1.25}
+    .acq-report-body>p{margin:7px 0 14px;font-size:13px;line-height:1.6;color:var(--muted)}
+    .acq-report-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:0 0 14px}
+    .acq-report-metrics div{background:#F6F9FF;border:1px solid var(--border);border-radius:10px;padding:10px 8px;min-width:0}
+    .acq-report-metrics dt{font-size:11px;line-height:1.4;color:#405171;overflow-wrap:anywhere}
+    .acq-report-metrics dd{margin:0 0 3px;font-size:25px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;line-height:1.1}
+    .acq-report-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+    .acq-report-table caption{text-align:left;color:var(--navy);font-weight:750;font-size:13px;margin:3px 0 8px}
+    .acq-report-table th{text-align:left;font-size:11px;color:var(--muted);padding:7px 5px;background:#F6F9FF}
+    .acq-report-table td{padding:9px 5px;border-bottom:1px solid var(--border);vertical-align:middle;overflow-wrap:anywhere;line-height:1.4}
+    .acq-report-table th:first-child{width:56%}
+    .acq-report-table strong{display:block;color:var(--navy);font-size:12px}
+    .acq-report-table small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+    .acq-report-more{margin-top:12px}
+    .acq-report-more summary{cursor:pointer;color:var(--blue);font-size:13px;font-weight:750;line-height:1.5;padding:8px 0}
+    .acq-report-more p{font-size:13px;color:var(--muted);line-height:1.6;margin:4px 0 0}
+    .acq-practice-foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:18px}
+    .acq-practice-foot p{margin:0;color:#405171;font-size:12px;line-height:1.6;max-width:760px}
+    .acq-practice-foot a{color:var(--blue);font-size:13px;font-weight:750;text-decoration:underline;text-underline-offset:3px}
+    .acq-practice + .seo-section.alt{background:#fff}
+    @media(max-width:900px){.acq-practice-grid{grid-template-columns:minmax(0,1fr)}}
+    @media(max-width:640px){.seo-section.acq-practice{padding:48px 0}.acq-demo-top,.acq-demo-panel{padding:16px}.acq-demo-tabs{margin:0 10px}.acq-report-body{padding:14px}.acq-report-bar{padding:12px 14px}.acq-report-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.acq-demo-fields div{padding:9px}.acq-demo-top h3,.acq-report-body h3{font-size:20px}}
+
     /* Mobile-only navigation: desktop layout and desktop links remain unchanged. */
   .mobile-nav-toggle,.mobile-nav-panel{display:none}
   @media (max-width:960px){
@@ -507,6 +563,105 @@
       </div>
     </section>
 
+    <section class="seo-section acq-practice" id="acquisitie-voorbeeld" aria-labelledby="acq-practice-title">
+      <div class="container">
+        <div class="section-kicker">B2B-acquisitie in de praktijk</div>
+        <h2 id="acq-practice-title">Van potentiële klant naar een eerste zakelijk gesprek.</h2>
+        <p class="seo-intro">Bekijk hoe gerichte klantenwerving, persoonlijke benadering en leadopvolging samenkomen. Zo zie je wat wij uit handen nemen en welk inzicht je als opdrachtgever behoudt.</p>
+        <p class="acq-demo-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7h.01" stroke-linecap="round"/></svg><span><strong>Fictief voorbeeld:</strong> alle organisaties, reacties en cijfers hieronder zijn illustratief, geen echte klantresultaten.</span></p>
+        <div class="acq-practice-grid">
+          <div class="acq-demo-card" id="acq-demo-process">
+            <div class="acq-demo-top">
+              <h3>Een voorbeeld van koude acquisitie</h3>
+              <p>Volg de vier fases voor een fictief schoonmaakbedrijf.</p>
+            </div>
+            <div class="acq-demo-tabs" hidden aria-label="Fases van acquisitie">
+              <button type="button" id="acq-demo-tab-0" aria-controls="acq-demo-panel-0">1. Onderzoek</button>
+              <button type="button" id="acq-demo-tab-1" aria-controls="acq-demo-panel-1">2. Benadering</button>
+              <button type="button" id="acq-demo-tab-2" aria-controls="acq-demo-panel-2">3. Opvolging</button>
+              <button type="button" id="acq-demo-tab-3" aria-controls="acq-demo-panel-3">4. Overdracht</button>
+            </div>
+            <div class="acq-demo-panel" id="acq-demo-panel-0">
+              <span class="acq-demo-phase">FASE 01 / 04 · ONDERZOEK</span>
+              <h4>Een nieuwe commerciële kans ontdekken</h4>
+              <p>Een fictief schoonmaakbedrijf zoekt nieuwe zakelijke klanten. We onderzoeken een organisatie die binnenkort een kantoorlocatie opent.</p>
+              <dl class="acq-demo-fields">
+                <div><dt>Commercieel signaal</dt><dd>Nieuwe kantoorlocatie</dd></div>
+                <div><dt>Relevantie</dt><dd>Binnen het werkgebied</dd></div>
+                <div><dt>Aandachtspunt</dt><dd>Bestaande schoonmaakafspraken onbekend</dd></div>
+              </dl>
+              <div class="acq-demo-statusline"><span>Contactstatus in dit voorbeeld</span><span class="acq-demo-tag active">Onderzocht</span></div>
+            </div>
+            <div class="acq-demo-panel" id="acq-demo-panel-1">
+              <span class="acq-demo-phase">FASE 02 / 04 · BENADERING</span>
+              <h4>Persoonlijk contact leggen</h4>
+              <p>Via een geschikt en toegestaan zakelijk kanaal informeren we naar de schoonmaakvoorzieningen op de nieuwe locatie.</p>
+              <dl class="acq-demo-fields">
+                <div><dt>Contactroute</dt><dd>Verantwoordelijke facilitair beheer</dd></div>
+                <div><dt>Benaderingshoek</dt><dd>Schoonmaak van de nieuwe locatie</dd></div>
+                <div><dt>Vervolg</dt><dd>Reactie afwachten</dd></div>
+              </dl>
+              <div class="acq-demo-statusline"><span>Contactstatus in dit voorbeeld</span><span class="acq-demo-tag active">Benaderd</span></div>
+            </div>
+            <div class="acq-demo-panel" id="acq-demo-panel-2">
+              <span class="acq-demo-phase">FASE 03 / 04 · OPVOLGING</span>
+              <h4>Een mogelijke samenwerking verkennen</h4>
+              <p>In dit fictieve scenario staat de organisatie open voor een kennismaking. We bespreken de situatie en onderzoeken de mogelijke behoefte.</p>
+              <dl class="acq-demo-fields">
+                <div><dt>Reactie</dt><dd>Open voor een kennismaking</dd></div>
+                <div><dt>Behoefte</dt><dd>Periodieke kantoorschoonmaak</dd></div>
+                <div><dt>Aandachtspunt</dt><dd>Omvang en frequentie bespreken</dd></div>
+              </dl>
+              <div class="acq-demo-statusline"><span>Contactstatus in dit voorbeeld</span><span class="acq-demo-tag positive">Interesse getoond</span></div>
+            </div>
+            <div class="acq-demo-panel" id="acq-demo-panel-3">
+              <span class="acq-demo-phase">FASE 04 / 04 · OVERDRACHT</span>
+              <h4>Een commerciële kans overdragen</h4>
+              <p>De opdrachtgever krijgt de context van het onderzoek, het verkennende gesprek en de voorgestelde vervolgstap.</p>
+              <dl class="acq-demo-fields">
+                <div><dt>Gespreksonderwerp</dt><dd>Schoonmaak nieuwe locatie</dd></div>
+                <div><dt>Vervolgactie</dt><dd>Dienstverlening bespreken</dd></div>
+                <div><dt>Verantwoordelijke</dt><dd>Opdrachtgever</dd></div>
+              </dl>
+              <div class="acq-demo-statusline"><span>Contactstatus in dit voorbeeld</span><span class="acq-demo-tag positive">Klaar voor vervolg</span></div>
+            </div>
+          </div>
+          <div class="acq-demo-card">
+            <div class="acq-report-bar"><span>YSlead | Acquisitieoverzicht</span><small>FICTIEVE DEMO</small></div>
+            <div class="acq-report-body">
+              <h3>Inzicht in jouw acquisitierapportage</h3>
+              <p>Zie welke bedrijven zijn onderzocht en benaderd, welke reacties binnenkomen en welke vervolgstappen nodig zijn.</p>
+              <dl class="acq-report-metrics">
+                <div><dt>Onderzocht</dt><dd>15</dd></div>
+                <div><dt>Benaderd</dt><dd>10</dd></div>
+                <div><dt>Reacties</dt><dd>4</dd></div>
+                <div><dt>Gesprek</dt><dd>1</dd></div>
+              </dl>
+              <table class="acq-report-table">
+                <caption>Uitgelichte contactstatussen</caption>
+                <thead><tr><th scope="col">Prospect en vervolgactie</th><th scope="col">Status</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Organisatie A</strong><small>Overdracht voorbereiden</small></td><td><span class="acq-demo-tag positive">Gesprek gevoerd</span></td></tr>
+                  <tr><td><strong>Organisatie B</strong><small>Behoefte verduidelijken</small></td><td><span class="acq-demo-tag active">Reactie ontvangen</span></td></tr>
+                  <tr><td><strong>Organisatie C</strong><small>Passende opvolging beoordelen</small></td><td><span class="acq-demo-tag">Reactie afwachten</span></td></tr>
+                  <tr><td><strong>Organisatie D</strong><small>Contact afsluiten</small></td><td><span class="acq-demo-tag">Niet geïnteresseerd</span></td></tr>
+                  <tr><td><strong>Organisatie E</strong><small>Contactroute beoordelen</small></td><td><span class="acq-demo-tag">Onderzocht</span></td></tr>
+                </tbody>
+              </table>
+              <details class="acq-report-more">
+                <summary>Wat ontvang je bij de overdracht?</summary>
+                <p>Per relevante prospect leggen we de onderzoekscontext, contactstatus, reacties en afgesproken vervolgstappen vast. Zo kun je een passend verkoopgesprek of offerte voorbereiden. De inhoud en frequentie van de rapportage stemmen we vooraf af.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+        <div class="acq-practice-foot">
+          <p>Dit is een mogelijke rapportagevorm, geen bestaand klantportaal of belofte van aantallen. Ook afwijzingen en onbeantwoorde benaderingen horen bij een transparant acquisitietraject.</p>
+          <a href="#aanvraag">Bespreek jouw acquisitietraject</a>
+        </div>
+      </div>
+    </section>
+
     <section class="seo-section alt" aria-labelledby="keuze">
       <div class="container">
         <div class="section-kicker">Welke aanpak past bij je?</div>
@@ -659,6 +814,45 @@
       window.addEventListener('resize', function () {
         if (window.innerWidth > 960) closeMenu();
       });
+    })();
+  </script>
+  <script>
+    (function(){
+      const demo=document.getElementById('acq-demo-process');
+      if(!demo)return;
+      const tabs=demo.querySelector('.acq-demo-tabs');
+      const buttons=Array.from(tabs.querySelectorAll('button'));
+      const panels=buttons.map(button=>document.getElementById(button.getAttribute('aria-controls')));
+      if(panels.some(panel=>!panel))return;
+      tabs.setAttribute('role','tablist');
+      buttons.forEach((button,i)=>{
+        button.setAttribute('role','tab');
+        panels[i].setAttribute('role','tabpanel');
+        panels[i].setAttribute('aria-labelledby',button.id);
+        panels[i].tabIndex=0;
+        button.addEventListener('click',()=>activate(i,false));
+        button.addEventListener('keydown',event=>{
+          let next;
+          if(event.key==='ArrowRight')next=(i+1)%buttons.length;
+          else if(event.key==='ArrowLeft')next=(i+buttons.length-1)%buttons.length;
+          else if(event.key==='Home')next=0;
+          else if(event.key==='End')next=buttons.length-1;
+          else return;
+          event.preventDefault();
+          activate(next,true);
+        });
+      });
+      function activate(index,focus){
+        buttons.forEach((button,i)=>{
+          const selected=i===index;
+          button.setAttribute('aria-selected',String(selected));
+          button.tabIndex=selected?0:-1;
+          panels[i].hidden=!selected;
+        });
+        if(focus)buttons[index].focus();
+      }
+      activate(0,false);
+      tabs.hidden=false;
     })();
   </script>
 </body>
