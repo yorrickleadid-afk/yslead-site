@@ -242,10 +242,19 @@
     .seo-step .count{color:var(--blue);font-size:13px;font-weight:850;margin-bottom:23px}
     .seo-step h3{font-size:20px;margin-bottom:12px}
     .seo-step p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}
-    .seo-faq{display:grid;gap:14px;margin-top:32px;max-width:910px}
-    .seo-faq details{background:white;border:1px solid var(--border);border-radius:14px;padding:20px 24px}
-    .seo-faq summary{cursor:pointer;font-weight:750;color:var(--navy);line-height:1.5}
-    .seo-faq p{color:var(--muted);line-height:1.7;margin:15px 0 0}
+    .acq-faq-section{padding:64px 0}
+    .seo-faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:20px;margin-top:28px}
+    .acq-faq-group{min-width:0;border:1px solid var(--border);border-radius:16px;background:#fff;overflow:hidden}
+    .acq-faq-group h3{font-size:16px;letter-spacing:-.02em;padding:15px 18px;background:var(--ice);border-bottom:1px solid var(--border)}
+    .seo-faq details+details{border-top:1px solid var(--border)}
+    .seo-faq summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:44px;padding:11px 18px;cursor:pointer;font-size:14px;font-weight:750;color:var(--navy);line-height:1.5;list-style:none;overflow-wrap:anywhere}
+    .seo-faq summary::-webkit-details-marker{display:none}
+    .seo-faq summary::after{content:"";flex:none;width:8px;height:8px;border-right:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(45deg);margin:0 3px 4px 0}
+    .seo-faq details[open] summary::after{transform:rotate(225deg);margin-top:5px}
+    .seo-faq summary:hover{background:#F6F9FF}
+    .seo-faq summary:focus-visible{outline:2px solid var(--blue);outline-offset:-3px}
+    .seo-faq p{color:var(--muted);font-size:14px;line-height:1.7;margin:0;padding:0 18px 15px;overflow-wrap:anywhere}
+    @media(max-width:760px){.seo-faq{grid-template-columns:minmax(0,1fr);gap:14px}}
     .seo-links{display:flex;flex-wrap:wrap;gap:16px}
     .seo-links a{color:var(--blue);font-weight:750;text-decoration:underline;text-underline-offset:3px}
     .seo-footercta{padding:80px 0}
@@ -254,7 +263,7 @@
     .acq-challenge-close{margin:28px 0 0}
     .seo-section.alt .seo-explain{background:#FFFFFF}
     @media(max-width:960px){.seo-steps{grid-template-columns:1fr}}
-    @media(max-width:640px){.seo-hero{padding:45px 0 55px}.seo-hero h1{font-size:39px}.seo-lead{font-size:16px}.seo-grid{grid-template-columns:1fr}.seo-section{padding:62px 0}.seo-actions .btn{width:100%}.seo-faq details{padding:17px}.seo-footercta{padding:55px 0}}
+    @media(max-width:640px){.seo-hero{padding:45px 0 55px}.seo-hero h1{font-size:39px}.seo-lead{font-size:16px}.seo-grid{grid-template-columns:1fr}.seo-section{padding:62px 0}.seo-actions .btn{width:100%}.acq-faq-section{padding:48px 0}.seo-faq summary{padding:10px 14px}.seo-faq p{padding:0 14px 14px}.acq-faq-group h3{padding:12px 14px}.seo-footercta{padding:55px 0}}
 
     /* Mobile-only navigation: desktop layout and desktop links remain unchanged. */
   .mobile-nav-toggle,.mobile-nav-panel{display:none}
@@ -519,18 +528,30 @@
       </div>
     </section>
 
-    <section class="seo-section" aria-labelledby="vragen">
+    <section class="seo-section acq-faq-section" aria-labelledby="vragen">
       <div class="container">
         <div class="section-kicker">Veelgestelde vragen</div>
-        <h2 id="vragen">Vragen over B2B-acquisitie uitbesteden.</h2>
+        <h2 id="vragen">Veelgestelde vragen over acquisitie en zakelijke klantenwerving.</h2>
         <div class="seo-faq">
-          <details><summary>Welke acquisitiewerkzaamheden neemt YSlead over?</summary><p>Onze basis bestaat uit prospectonderzoek, een passende eerste benadering, opvolging van reacties en het voeren van eerste, verkennende gesprekken binnen vooraf afgestemde kaders.</p></details>
-          <details><summary>Neemt YSlead ook offertes en onderhandelingen over?</summary><p>Niet standaard. Verdere acquisitie en verkoopopvolging kunnen in overleg worden besproken. We leggen vooraf vast welke rol YSlead daarbij krijgt en welke besluiten bij jouw bedrijf blijven.</p></details>
-          <details><summary>Wat is het verschil tussen B2B-leadgeneratie uitbesteden en acquisitie uitbesteden?</summary><p>Leadgeneratie kan zowel het vinden van relevante bedrijven als het verkrijgen van geïnteresseerde reacties betekenen. Bij YSlead kun je uitsluitend een onderzochte prospectlijst afnemen, of daarnaast de eerste outreach en verkennende gesprekken uitbesteden. We spreken expliciet af wat je ontvangt.</p></details>
-          <details><summary>Kan ik alleen de eerste fase van koude acquisitie uitbesteden?</summary><p>Ja. Onze basisdienst richt zich op het onderzoeken en benaderen van passende prospects, het opvolgen van reacties en het voeren van eerste gesprekken. Verdere verkoopopvolging, onderhandelingen en offertes horen daar niet automatisch bij.</p></details>
-          <details><summary>Wat kost het uitbesteden van acquisitie?</summary><p>Dat hangt af van je doelgroep, de gewenste contactkanalen, de omvang van het traject en de hoeveelheid opvolging. We doen een voorstel op maat voordat werkzaamheden starten.</p></details>
-          <details><summary>Garandeert YSlead afspraken of nieuwe klanten?</summary><p>Nee. Wij kunnen het afgesproken commerciële werk uitvoeren, maar geen reacties, gesprekken of opdrachten garanderen. We rapporteren resultaten en beperkingen duidelijk.</p></details>
-          <details><summary>Kan ik ook alleen een leadlijst bestellen?</summary><p>Ja. Je kunt onze <a href="/leads-kopen/" style="color:var(--blue);text-decoration:underline">onderzochte B2B-leadlijsten</a> blijven afnemen zonder dat je de acquisitie aan ons uitbesteedt.</p></details>
+          <div class="acq-faq-group">
+            <h3>Onze dienstverlening</h3>
+            <details><summary>Welke acquisitiewerkzaamheden neemt YSlead over?</summary><p>Onze basis bestaat uit prospectonderzoek, een passende eerste benadering, opvolging van reacties en het voeren van eerste, verkennende gesprekken binnen vooraf afgestemde kaders.</p></details>
+            <details><summary>Wat is het verschil tussen B2B-leadgeneratie uitbesteden en acquisitie uitbesteden?</summary><p>Leadgeneratie kan zowel het vinden van relevante bedrijven als het verkrijgen van geïnteresseerde reacties betekenen. Bij YSlead kun je uitsluitend een onderzochte prospectlijst afnemen, of daarnaast de eerste persoonlijke benadering en verkennende gesprekken uitbesteden. We spreken expliciet af wat je ontvangt.</p></details>
+            <details><summary>Kan ik alleen de eerste fase van koude acquisitie uitbesteden?</summary><p>Ja. Onze basisdienst richt zich op het onderzoeken en benaderen van passende prospects, het opvolgen van reacties en het voeren van eerste gesprekken. Verdere verkoopopvolging, onderhandelingen en offertes horen daar niet automatisch bij.</p></details>
+            <details><summary>Hoe kan ik meer zakelijke klanten vinden?</summary><p>Door gericht bedrijven te onderzoeken die aansluiten bij jouw dienstverlening en deze op een passend moment persoonlijk te benaderen. YSlead kan zowel het vinden van potentiële klanten als de eerste benadering en opvolging verzorgen.</p></details>
+            <details><summary>Is acquisitie uitbesteden ook geschikt voor kleine bedrijven en het mkb?</summary><p>Ja. Vooral wanneer je geen eigen salesteam hebt of onvoldoende tijd hebt voor structurele klantenwerving, kan externe acquisitie interessant zijn. We stemmen de aanpak af op jouw bedrijf, doelgroep en beschikbare capaciteit.</p></details>
+            <details><summary>Hoe vinden jullie geschikte potentiële klanten voor mijn bedrijf?</summary><p>We onderzoeken welke bedrijven aansluiten bij jouw ideale klantprofiel. Daarbij kijken we naar actuele ontwikkelingen, commerciële signalen, zakelijke contactmogelijkheden en de relevantie van jouw dienstverlening.</p></details>
+            <details><summary>Kan ik ook alleen een leadlijst bestellen?</summary><p>Ja. Je kunt onze <a href="/leads-kopen/" style="color:var(--blue);text-decoration:underline">onderzochte B2B-leadlijsten</a> blijven afnemen zonder dat je de acquisitie aan ons uitbesteedt.</p></details>
+          </div>
+          <div class="acq-faq-group">
+            <h3>Samenwerking en resultaten</h3>
+            <details><summary>Wat kost acquisitie uitbesteden?</summary><p>Dat hangt af van je doelgroep, de gewenste contactkanalen, de omvang van het traject en de hoeveelheid opvolging. We doen een voorstel op maat voordat werkzaamheden starten.</p></details>
+            <details><summary>Via welke kanalen benaderen jullie nieuwe klanten?</summary><p>We bespreken vooraf welke zakelijke contactkanalen geschikt en toegestaan zijn voor jouw doelgroep. De benadering wordt afgestemd op jouw onderneming en de situatie van iedere prospect.</p></details>
+            <details><summary>Hoe houd ik inzicht in mijn uitbestede acquisitie?</summary><p>Je ontvangt volgens vooraf gemaakte afspraken een overzicht van onderzochte en benaderde bedrijven, contactstatussen, relevante reacties en mogelijke vervolgstappen. Zo behoud je inzicht en controle over jouw commerciële traject.</p></details>
+            <details><summary>Hoe lang duurt het voordat uitbestede acquisitie resultaat oplevert?</summary><p>Dat verschilt per doelgroep, dienstverlening en commerciële situatie. We spreken vooraf een planning af en houden je op de hoogte van de voortgang. Reacties, gesprekken en nieuwe opdrachten kunnen niet worden gegarandeerd.</p></details>
+            <details><summary>Garandeert YSlead afspraken of nieuwe klanten?</summary><p>Nee. Wij kunnen het afgesproken commerciële werk uitvoeren, maar geen reacties, gesprekken of opdrachten garanderen. We rapporteren resultaten en beperkingen duidelijk.</p></details>
+            <details><summary>Neemt YSlead ook offertes en onderhandelingen over?</summary><p>Niet standaard. Verdere acquisitie en verkoopopvolging kunnen in overleg worden besproken. We leggen vooraf vast welke rol YSlead daarbij krijgt en welke besluiten bij jouw bedrijf blijven.</p></details>
+          </div>
         </div>
       </div>
     </section>
