@@ -249,6 +249,10 @@
     .seo-links{display:flex;flex-wrap:wrap;gap:16px}
     .seo-links a{color:var(--blue);font-weight:750;text-decoration:underline;text-underline-offset:3px}
     .seo-footercta{padding:80px 0}
+    .acq-challenge-icon{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#EDF4FF;color:var(--blue);margin-bottom:16px}
+    .acq-challenge-icon svg{width:24px;height:24px}
+    .acq-challenge-close{margin:28px 0 0}
+    .seo-section.alt .seo-explain{background:#FFFFFF}
     @media(max-width:960px){.seo-steps{grid-template-columns:1fr}}
     @media(max-width:640px){.seo-hero{padding:45px 0 55px}.seo-hero h1{font-size:39px}.seo-lead{font-size:16px}.seo-grid{grid-template-columns:1fr}.seo-section{padding:62px 0}.seo-actions .btn{width:100%}.seo-faq details{padding:17px}.seo-footercta{padding:55px 0}}
 
@@ -364,11 +368,42 @@
       </div>
     </header>
 
-    <section class="seo-section" aria-labelledby="wat-we-doen">
+    <section class="seo-section" aria-labelledby="nieuwe-klanten">
+      <div class="container">
+        <div class="section-kicker">Nieuwe zakelijke klanten</div>
+        <h2 id="nieuwe-klanten">Meer zakelijke klanten vinden, zonder alles zelf te doen.</h2>
+        <p class="seo-intro">Nieuwe klanten werven kost tijd. Zeker wanneer je ook verantwoordelijk bent voor bestaande klanten en de dagelijkse werkzaamheden van jouw bedrijf. Herken je een van deze situaties?</p>
+        <div class="seo-grid">
+          <article class="seo-card acq-challenge">
+            <span class="acq-challenge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <h3>Onvoldoende tijd voor acquisitie</h3>
+            <p>Je bent vooral bezig met bestaande klanten en de dagelijkse werkzaamheden. Actief nieuwe klanten werven schiet er daardoor bij in.</p>
+          </article>
+          <article class="seo-card acq-challenge">
+            <span class="acq-challenge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6M18 14a5 5 0 0 1 3 4v2"/></svg></span>
+            <h3>Afhankelijk van je eigen netwerk</h3>
+            <p>Nieuwe opdrachten komen vooral via bestaande relaties en aanbevelingen. Je wilt ook bedrijven bereiken die jou nog niet kennen.</p>
+          </article>
+          <article class="seo-card acq-challenge">
+            <span class="acq-challenge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>
+            <h3>Ruimte voor nieuwe opdrachten</h3>
+            <p>Je hebt capaciteit om meer klanten te helpen, maar bereikt nog onvoldoende bedrijven die aansluiten op jouw dienstverlening.</p>
+          </article>
+          <article class="seo-card acq-challenge">
+            <span class="acq-challenge-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></span>
+            <h3>Moeite met het vinden van passende klanten</h3>
+            <p>Je weet wat je bedrijf te bieden heeft, maar het is lastig om te bepalen welke organisaties interessant zijn om te benaderen.</p>
+          </article>
+        </div>
+        <p class="seo-intro acq-challenge-close">Met hulp bij acquisitie kun je gericht nieuwe commerciële kansen onderzoeken en zakelijke contacten leggen, terwijl jij tijd overhoudt voor jouw eigen dienstverlening.</p>
+      </div>
+    </section>
+
+    <section class="seo-section alt" aria-labelledby="wat-we-doen">
       <div class="container">
         <div class="section-kicker">Onze dienstverlening</div>
-        <h2 id="wat-we-doen">Van onderzochte prospect naar een eerste zakelijk gesprek.</h2>
-        <p class="seo-intro">We combineren de onderzoeksaanpak van YSlead met gerichte acquisitie. Zo begint het contact niet met een willekeurige verkooppitch, maar met een onderbouwde reden waarom een bedrijf bij jouw aanbod zou kunnen passen.</p>
+        <h2 id="wat-we-doen">B2B-leadgeneratie uitbesteden: van potentiële klant naar eerste gesprek.</h2>
+        <p class="seo-intro">YSlead helpt jouw bedrijf bij het vinden en persoonlijk benaderen van nieuwe zakelijke klanten. We combineren diepgaand prospectonderzoek met gerichte acquisitie, zodat iedere benadering begint met een onderbouwde reden waarom een bedrijf bij jouw aanbod zou kunnen passen.</p>
         <div class="seo-grid">
           <article class="seo-card">
             <span class="seo-label">01 / Selectie</span>
@@ -376,9 +411,9 @@
             <p>We bepalen samen jouw ideale klant en onderzoeken passende bedrijven, actuele signalen en mogelijke commerciële aanknopingspunten.</p>
           </article>
           <article class="seo-card">
-            <span class="seo-label">02 / Eerste outreach</span>
+            <span class="seo-label">02 / Eerste benadering</span>
             <h3>Persoonlijk contact leggen</h3>
-            <p>We bereiden een gerichte benadering voor en leggen via vooraf afgesproken, toegestane zakelijke kanalen het eerste contact.</p>
+            <p>We bereiden een persoonlijke benadering voor en leggen namens jouw bedrijf via vooraf afgesproken, toegestane zakelijke kanalen het eerste contact met potentiële klanten.</p>
           </article>
           <article class="seo-card">
             <span class="seo-label">03 / Gesprekken</span>
@@ -394,11 +429,11 @@
       </div>
     </section>
 
-    <section class="seo-section alt" aria-labelledby="wat-is-inbegrepen">
+    <section class="seo-section" aria-labelledby="wat-is-inbegrepen">
       <div class="container">
         <div class="section-kicker">Heldere afspraken</div>
-        <h2 id="wat-is-inbegrepen">Eerste acquisitie als basis. Verdere verkoopopvolging in overleg.</h2>
-        <p class="seo-intro">Onze focus ligt op de start van het commerciële traject: prospects onderzoeken, persoonlijk benaderen, reacties opvolgen en eerste gesprekken voeren. Wil je daarnaast dat we langer betrokken blijven, bijvoorbeeld bij uitgebreide salesopvolging, offertes of ondersteuning richting een opdracht? Dan bespreken we apart wat haalbaar is, wie welke besluiten neemt en welke werkzaamheden daarbij horen.</p>
+        <h2 id="wat-is-inbegrepen">Een deel van je sales uitbesteden, zonder de regie te verliezen.</h2>
+        <p class="seo-intro">Je hoeft niet je volledige verkoopproces uit te besteden. YSlead verzorgt het vinden en benaderen van potentiële klanten, de eerste opvolging en verkennende gesprekken. Wil je daarnaast commerciële ondersteuning bij verdere verkoopgesprekken, offertes of onderhandelingen? Dan bespreken we apart wat haalbaar is, wie welke besluiten neemt en welke werkzaamheden daarbij horen.</p>
         <div class="seo-explain"><strong>Transparant:</strong> we beloven geen vast aantal geïnteresseerde bedrijven, afspraken of nieuwe klanten. Resultaten hangen onder andere af van de doelgroep, het aanbod, de gekozen contactkanalen en de reactie van prospects. We spreken vooraf af welke werkzaamheden en rapportages je kunt verwachten.</div>
         <div class="seo-links" style="margin-top:28px">
           <a href="/commerciele-signalen/">Zo onderzoeken wij commerciële signalen</a>
@@ -407,11 +442,11 @@
       </div>
     </section>
 
-    <section class="seo-section" aria-labelledby="koude-acquisitie">
+    <section class="seo-section alt" aria-labelledby="koude-acquisitie">
       <div class="container">
         <div class="section-kicker">Koude acquisitie en leadgeneratie</div>
         <h2 id="koude-acquisitie">Koude acquisitie uitbesteden, maar zelf de regie houden.</h2>
-        <p class="seo-intro">Bij koude acquisitie benader je bedrijven waarmee nog geen bestaande commerciële relatie is. Dat vraagt een goed zoekprofiel, zorgvuldig onderzoek en een persoonlijke openingshoek. Bij YSlead kun je juist dat eerste deel van B2B-leadgeneratie en outbound sales uitbesteden, zonder meteen je complete verkoopproces over te dragen.</p>
+        <p class="seo-intro">Bij koude acquisitie leg je contact met bedrijven waarmee je nog geen bestaande commerciële relatie hebt. Als acquisitiebureau kijken we verder dan alleen een lijst met bedrijfsnamen. We onderzoeken welke organisaties bij jouw aanbod passen en of ontwikkelingen zoals vacatures, verhuizingen of uitbreidingen een relevante aanleiding voor contact vormen. Ook een sterke structurele aansluiting kan interessant zijn. Zo kun je gerichte B2B-leadgeneratie en de eerste benadering uitbesteden, zonder ongerichte campagnes of onbewezen koopintentie als uitgangspunt te nemen.</p>
         <div class="seo-grid">
           <article class="seo-card">
             <span class="seo-label">Voor wie / Recruitment</span>
@@ -441,22 +476,22 @@
     <section class="seo-section" aria-labelledby="aanpak-titel" id="aanpak">
       <div class="container">
         <div class="section-kicker">Onze werkwijze</div>
-        <h2 id="aanpak-titel">Een acquisitietraject afgestemd op jouw aanbod.</h2>
+        <h2 id="aanpak-titel">Zo werkt klantenwerving uitbesteden bij YSlead.</h2>
         <div class="seo-steps">
           <div class="seo-step">
             <div class="count">STAP 01</div>
-            <h3>We bepalen wie je wilt bereiken</h3>
+            <h3>Jouw ideale klant bepalen</h3>
             <p>We bespreken jouw dienst, ideale klant, regio, gespreksonderwerpen en relevante uitsluitingen. Ook leggen we de grenzen van onze rol vast.</p>
           </div>
           <div class="seo-step">
             <div class="count">STAP 02</div>
-            <h3>We starten met gerichte acquisitie</h3>
-            <p>We zoeken en onderzoeken prospects en verzorgen de afgesproken eerste benadering, contactopvolging en kennismakingsgesprekken.</p>
+            <h3>Nieuwe klanten vinden en benaderen</h3>
+            <p>We onderzoeken passende bedrijven en benaderen ze persoonlijk via de afgesproken, toegestane zakelijke kanalen. We volgen reacties op en voeren waar passend eerste kennismakingsgesprekken.</p>
           </div>
           <div class="seo-step">
             <div class="count">STAP 03</div>
-            <h3>Je houdt overzicht en regie</h3>
-            <p>We koppelen de contactstatus en relevante inzichten terug. Verdere stappen, zoals een offerte of verkoopgesprek, bepalen we samen.</p>
+            <h3>Reacties opvolgen en terugkoppelen</h3>
+            <p>Je krijgt inzicht in de contactstatus, reacties en relevante commerciële kansen. Verdere stappen, zoals een offerte of verkoopgesprek, bepalen we samen. Zo houd je overzicht en regie.</p>
           </div>
         </div>
       </div>
